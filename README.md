@@ -14,7 +14,7 @@
 - Linux, Docker, Cloud infrastructure
 
 ### 🌎 Where to find me
-- Discord: Axiom#2707
+- Discord: 4xi0m4
 
 ---
 
